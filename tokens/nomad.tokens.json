@@ -14,7 +14,10 @@
       "height": 2556,
       "scale": 3
     },
-    "fontLicense": "Use system-installed PingFang SC; do not redistribute font binaries."
+    "fontLicense": "Use system-installed PingFang SC; do not redistribute font binaries.",
+    "locale": "en-US",
+    "uiLanguage": "English only",
+    "typographyNote": "PingFang SC for English UI text by product direction"
   },
   "color": {
     "background": {
