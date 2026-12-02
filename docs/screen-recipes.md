@@ -1,6 +1,6 @@
 # Screen recipes and extension patterns
 
-These are **reusable compositions**, not pixel-exact captures. Use the iPhone 16 standard frame (393 × 852 pt) and actual safe-area layout.
+These are **English-language UI** reusable compositions, not pixel-exact captures. Use the iPhone 16 standard frame (393 × 852 pt) and actual safe-area layout.
 
 ## A — Sign in (Brand-first)
 
@@ -37,9 +37,9 @@ These are **reusable compositions**, not pixel-exact captures. Use the iPhone 16
 1. Shared app header.
 2. At content top, large weight reading centered horizontally.
 3. Blue-to-cyan full-width pill progress bar beneath.
-4. Two short supplementary labels: `已用 76%` and `剩余 5.5 kg`.
+4. Two short supplementary labels: `76% of limit` and `5.5 kg remaining`.
 5. Center the same smart bag product image with softly realistic shadow.
-6. Single line product identifier `Cassie 的 NOMAD-MOD2`.
+6. Single line product identifier `Cassie's NOMAD-MOD2`.
 7. Pale blue flight information card: `PVG` → `LAX`, city names and cabin label.
 8. Four-item bottom tab; Weight is selected.
 
@@ -60,4 +60,4 @@ Use the three modes as templates, not strict page limits:
 
 ## Content logic and localization
 
-Maintain honest data states: live location, weight sensor and flight details require actual integrations. For static mockups, use clearly fictional sample addresses. Use proper locale number/unit formatting, and inspect Chinese characters in generated screenshots before product use.
+Maintain honest data states: live location, weight sensor and flight details require actual integrations. For static mockups, use clearly fictional sample addresses. Use consistent en-US copy and number/unit formatting, and inspect all English text in generated screenshots before product use. Do not use Chinese UI strings.
