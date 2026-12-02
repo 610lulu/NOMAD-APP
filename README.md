@@ -6,8 +6,6 @@ NOMAD combines **airy minimalism**, **soft industrial hardware aesthetics**, **i
 
 > The picture is an AI-generated, optimized visual preview; use the design tokens and screen recipes for implementation rather than tracing pixels.
 
-![NOMAD English-language iPhone 16 three-screen preview](./assets/nomad-iphone16-three-screen.webp)
-
 ## Get started
 
 1. Open [SKILL.md](./SKILL.md) and use its instructions as an AI design agent skill.
