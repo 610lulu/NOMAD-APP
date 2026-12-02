@@ -1,6 +1,6 @@
 ---
 name: nomad-airy-precision
-description: Reusable design skill for building consistent NOMAD smart-luggage interfaces on the standard iPhone 16, using PingFang SC, native iOS patterns, premium hardware imagery, blue-cyan accents and whitespace-first composition.
+description: Reusable design skill for building consistent NOMAD smart-luggage interfaces on the standard iPhone 16, using English-only copy, PingFang SC, native iOS patterns, premium hardware imagery, blue-cyan accents and whitespace-first composition.
 ---
 
 # NOMAD — Airy Precision Design Skill
@@ -21,10 +21,11 @@ Treat screenshot dimensions, colors and spacing as estimates unless exported des
 ## Non-negotiable constraints
 
 - **Device:** standard Apple iPhone 16; design frame **393 × 852 pt**. Export at **1179 × 2556 px** for native @3× raster output. For full-device marketing composites, preserve the 393:852 *screen* aspect ratio inside the phone frame.
-- **Typography:** use **PingFang SC (苹方)** across the app; use Regular 400, Medium 500, Semibold 600. On platforms without it, fall back to system UI sans-serif; do not bundle Apple-owned font binaries.
+- **UI language:** **English only (en-US) is mandatory for all user-facing strings**: buttons, hints, field labels, tab names, map labels, alerts, device status, units and travel details. Do not produce Chinese UI copy. Keep the product's brand name NOMAD unchanged.
+- **Typography:** use **PingFang SC (苹方)** as the requested app typeface even when rendering English; use Regular 400, Medium 500, Semibold 600. On platforms without it, fall back to system UI sans-serif; do not bundle Apple-owned font binaries.
 - **Platform:** iOS-first patterns. Account for Dynamic Island, status bar, variable system safe areas and home indicator; do not place interactive content under system UI. Use SF Symbols or closely equivalent stroke icons.
 - **Colors:** white/off-white bases; ink navy headings; functional blue accents and blue→cyan gradients; light blue support shapes. Avoid purple, neon pink, loud multi-color surfaces, and indiscriminate gradients.
-- **Interaction:** minimum recommended touch target **44 × 44 pt**; maintain legibility and sufficient contrast; design for long Chinese strings and Dynamic Type adaptation.
+- **Interaction:** minimum recommended touch target **44 × 44 pt**; maintain legibility and sufficient contrast; design for variable-length English strings and Dynamic Type adaptation.
 - **Hardware:** one consistent, realistic NOMAD smart luggage/bag visual with slate-gray materials, metallic edging and a warm brass accent. Do not replace it with unrelated suitcases or generic illustration unless asked.
 - **Hierarchy:** maximum one visually dominant CTA or primary metric per viewport; leave generous white space.
 
@@ -47,6 +48,19 @@ Treat screenshot dimensions, colors and spacing as estimates unless exported des
 
 For finer implementation details, consult `docs/screen-recipes.md`.
 
+## Canonical English UI vocabulary
+
+| Element | Copy |
+| --- | --- |
+| Authentication | Email, Password, Forgot Password?, Sign In, Don't have an account?, Sign Up |
+| Tabs | Home, Weight, Locate, Profile |
+| Locate | 400 XX Street Apt XX, 20 feet away, Online |
+| Weight | 17.5 kg / 23 kg, 76% of limit, 5.5 kg remaining |
+| Device | Cassie's NOMAD-MOD2 |
+| Travel | PVG, Shanghai, LAX, Los Angeles, Economy |
+
+Map place names may remain local proper nouns or romanized spellings, but UI control labels must always use English.
+
 ## Token usage
 
 Use semantic values from `tokens/nomad.tokens.json`, not arbitrary recolors. Approximate reference values are starting points, not claims about an existing brand source file.
@@ -56,7 +70,7 @@ Use semantic values from `tokens/nomad.tokens.json`, not arbitrary recolors. App
 Before presenting design output, verify:
 
 - [ ] Frame uses iPhone 16 standard 393 × 852 pt, not Pro/Plus/Max.
-- [ ] Typography specifies PingFang SC throughout Chinese UI.
+- [ ] All visible UI strings are English only; typography specifies PingFang SC throughout.
 - [ ] Dynamic Island and system bars are visibly or structurally respected.
 - [ ] Content is not obscured by a home indicator or tab bar.
 - [ ] Headers, side padding, icon strokes, shadows and cards are consistent.
