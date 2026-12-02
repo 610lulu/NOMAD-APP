@@ -55,6 +55,10 @@ For weights, show the metric, then the progress bar, then its interpretation. Us
 
 Contrast must be verified in real implementation. A pretty low-contrast border is not a substitute for a clear focus state.
 
+## UI language
+
+English (en-US) is the default and required language for all visible NOMAD screens. Keep text labels, controls, statuses, navigation and metric explanations in English. The requested font is PingFang SC even for English labels; do not change to SF Pro without a new user instruction. Street and city proper names can appear in locally established Latin spellings.
+
 ## Layout & hierarchy
 
 - Logical frame: **393 × 852 pt**, native iPhone 16 standard.
