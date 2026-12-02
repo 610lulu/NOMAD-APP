@@ -1,0 +1,298 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "NOMAD Airy Precision",
+  "meta": {
+    "source": "Estimated from supplied 3-screen reference; not source Figma measurements",
+    "target": "iPhone 16 standard",
+    "frame": {
+      "width": 393,
+      "height": 852,
+      "unit": "pt"
+    },
+    "raster": {
+      "width": 1179,
+      "height": 2556,
+      "scale": 3
+    },
+    "fontLicense": "Use system-installed PingFang SC; do not redistribute font binaries."
+  },
+  "color": {
+    "background": {
+      "primary": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "subtle": {
+        "$value": "#F7FAFD",
+        "$type": "color"
+      }
+    },
+    "ink": {
+      "primary": {
+        "$value": "#0A2546",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#4A5C78",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "#8191A8",
+        "$type": "color"
+      }
+    },
+    "brand": {
+      "blue": {
+        "$value": "#0066D8",
+        "$type": "color"
+      },
+      "brightBlue": {
+        "$value": "#087DEA",
+        "$type": "color"
+      },
+      "cyan": {
+        "$value": "#28C4F4",
+        "$type": "color"
+      },
+      "gradientStart": {
+        "$value": "#0066D8",
+        "$type": "color"
+      },
+      "gradientEnd": {
+        "$value": "#28C4F4",
+        "$type": "color"
+      }
+    },
+    "surface": {
+      "card": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "travel": {
+        "$value": "#EEF6FF",
+        "$type": "color"
+      },
+      "field": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "map": {
+        "$value": "#E9EDF3",
+        "$type": "color"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "#DCE7F3",
+        "$type": "color"
+      },
+      "field": {
+        "$value": "#ABC4E3",
+        "$type": "color"
+      }
+    },
+    "status": {
+      "success": {
+        "$value": "#21C75B",
+        "$type": "color"
+      },
+      "track": {
+        "$value": "#E5EAF1",
+        "$type": "color"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "primary": {
+        "$value": "PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif",
+        "$type": "fontFamily"
+      }
+    },
+    "weight": {
+      "regular": {
+        "$value": 400,
+        "$type": "fontWeight"
+      },
+      "medium": {
+        "$value": 500,
+        "$type": "fontWeight"
+      },
+      "semibold": {
+        "$value": 600,
+        "$type": "fontWeight"
+      }
+    }
+  },
+  "typography": {
+    "hero": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 40,
+        "fontWeight": 600,
+        "lineHeight": 48
+      },
+      "$type": "typography"
+    },
+    "largeTitle": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 32,
+        "fontWeight": 600,
+        "lineHeight": 40
+      },
+      "$type": "typography"
+    },
+    "sectionTitle": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 22,
+        "fontWeight": 600,
+        "lineHeight": 30
+      },
+      "$type": "typography"
+    },
+    "cardTitle": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 17,
+        "fontWeight": 600,
+        "lineHeight": 24
+      },
+      "$type": "typography"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 16,
+        "fontWeight": 400,
+        "lineHeight": 24
+      },
+      "$type": "typography"
+    },
+    "detail": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 14,
+        "fontWeight": 400,
+        "lineHeight": 20
+      },
+      "$type": "typography"
+    },
+    "tab": {
+      "$value": {
+        "fontFamily": "PingFang SC",
+        "fontSize": 11,
+        "fontWeight": 500,
+        "lineHeight": 14
+      },
+      "$type": "typography"
+    }
+  },
+  "spacing": {
+    "4": {
+      "$value": 4,
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": 8,
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": 12,
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": 16,
+      "$type": "dimension"
+    },
+    "20": {
+      "$value": 20,
+      "$type": "dimension"
+    },
+    "24": {
+      "$value": 24,
+      "$type": "dimension"
+    },
+    "32": {
+      "$value": 32,
+      "$type": "dimension"
+    },
+    "40": {
+      "$value": 40,
+      "$type": "dimension"
+    },
+    "48": {
+      "$value": 48,
+      "$type": "dimension"
+    }
+  },
+  "radius": {
+    "small": {
+      "$value": 10,
+      "$type": "dimension"
+    },
+    "field": {
+      "$value": 14,
+      "$type": "dimension"
+    },
+    "card": {
+      "$value": 20,
+      "$type": "dimension"
+    },
+    "pill": {
+      "$value": 999,
+      "$type": "dimension"
+    }
+  },
+  "borderWidth": {
+    "hairline": {
+      "$value": 0.5,
+      "$type": "dimension"
+    },
+    "regular": {
+      "$value": 1,
+      "$type": "dimension"
+    }
+  },
+  "size": {
+    "touchTarget": {
+      "$value": 44,
+      "$type": "dimension"
+    },
+    "sidePadding": {
+      "$value": 20,
+      "$type": "dimension"
+    },
+    "header": {
+      "$value": 52,
+      "$type": "dimension"
+    },
+    "progressHeight": {
+      "$value": 16,
+      "$type": "dimension"
+    }
+  },
+  "shadow": {
+    "floatingCard": {
+      "$value": {
+        "color": "#0A254619",
+        "offsetX": 0,
+        "offsetY": 6,
+        "blur": 20,
+        "spread": 0
+      },
+      "$type": "shadow"
+    },
+    "button": {
+      "$value": {
+        "color": "#0066D82B",
+        "offsetX": 0,
+        "offsetY": 5,
+        "blur": 12,
+        "spread": 0
+      },
+      "$type": "shadow"
+    }
+  }
+}
