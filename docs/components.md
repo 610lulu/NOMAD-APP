@@ -1,6 +1,6 @@
 # NOMAD components
 
-All dimensions are **iOS logical points (pt)** unless stated otherwise.
+All dimensions are **iOS logical points (pt)** unless stated otherwise. **All visible product UI copy must be English (en-US)**; PingFang SC remains the chosen system font.
 
 ## Brand wordmark
 
@@ -63,7 +63,7 @@ All dimensions are **iOS logical points (pt)** unless stated otherwise.
 
 ## Bottom tab navigation
 
-- Four entries: Home / Weight / Locate / Profile; Chinese equivalent 首页 / 重量 / 定位 / 我的.
+- Four entries: **Home / Weight / Locate / Profile**. Render all navigation labels in English only.
 - Icon above label, selected active brand blue, inactive muted blue-gray.
 - Native-safe tab-bar height with extra bottom safe-area, not a fixed overlay drawn under the home indicator.
 - Hide tab bar on authentication screens.
@@ -76,4 +76,4 @@ All dimensions are **iOS logical points (pt)** unless stated otherwise.
 
 ## Responsive and accessibility
 
-Minimum 44 × 44 pt hit region; support long Chinese labels, reduced motion, sufficient foreground/background contrast, VoiceOver, and dynamic font sizes. Preserve screen hierarchy when font size increases rather than clipping text.
+Minimum 44 × 44 pt hit region; support variable-length English labels, reduced motion, sufficient foreground/background contrast, VoiceOver, and dynamic font sizes. Preserve screen hierarchy when font size increases rather than clipping text.
