@@ -4,6 +4,10 @@
 
 NOMAD combines **airy minimalism**, **soft industrial hardware aesthetics**, **iOS-native interactions**, and **clear travel data visualization**. The design is derived from the provided three-screen visual reference and the refined iPhone 16 / PingFang SC direction.
 
+![NOMAD three-screen iPhone 16 concept preview](./assets/nomad-iphone16-three-screen.webp)
+
+> The picture is an AI-generated, optimized visual preview; use the design tokens and screen recipes for implementation rather than tracing pixels.
+
 ## Get started
 
 1. Open [SKILL.md](./SKILL.md) and use its instructions as an AI design agent skill.
@@ -47,6 +51,7 @@ prompts/
   generate-ui.md
 assets/
   README.md
+  nomad-iphone16-three-screen.webp
 ~~~
 
 ## Fidelity and asset notes
