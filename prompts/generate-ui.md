@@ -1,31 +1,55 @@
-# Image-generation prompt — NOMAD iPhone 16
+# NOMAD iPhone 16 — English-only UI generation prompt
 
-## Master prompt (Chinese)
+## Master prompt
 
-请以提供的 NOMAD 三屏截图作为风格基准，制作一张高保真、精致的 Apple iPhone 16 **标准版** UI 产品预览图。画面为三台大小一致、正面直视、边缘对齐的 iPhone 16 设备，从左到右展示【登录】【定位】【重量】。每块屏幕严格以 **393 × 852 pt** 的界面比例设计（@3×：1179 × 2556 px），设备具有符合 iPhone 16 标准版的灵动岛、状态栏、屏幕圆角和 Home Indicator。不要使用 Pro / Plus / Max 外观比例。
+Create one premium, high-fidelity product showcase image featuring **three Apple iPhone 16 standard models** arranged side by side, front-facing, identical size and aligned: **Sign In**, **Locate**, and **Weight**, left to right. Each phone screen uses the iPhone 16 standard 393 × 852 pt layout ratio (1179 × 2556 px @3×), Dynamic Island, status bar, correct screen corner shape, and home indicator. Do not substitute iPhone 16 Pro, Plus, or Max proportions.
 
-整体视觉采用 **NOMAD Airy Precision** 设计语言：大量纯白留白、高端智能旅行硬件质感、深海军蓝标题、品牌蓝到青色的克制渐变、浅冰蓝色轻柔曲线、圆润精确的卡片、细腻描边和轻阴影。全部中文字体统一使用 **PingFang SC 苹方**，文字清楚且符合 Apple iOS 原生导航与交互风格，图标使用 SF Symbols 风格。
+**Absolute copy rule:** Every visible user-interface label must be **English only (en-US)**: no Chinese characters in any fields, tabs, buttons, map statuses, details or metadata. Keep `NOMAD` as the brand wordmark. Use **PingFang SC (苹方)** as the typography family for the English-language UI, with Regular, Medium and Semibold hierarchy, sharp readable type and native Apple iOS ergonomics.
 
-左侧【登录】：上半部居中大号蓝青渐变 NOMAD 品牌字样，下方一个真实写实、灰黑色编织/皮革材质、金属包边和少量金色硬件细节的智能行李袋，背景以淡蓝曲线轻轻衬托；底部为电子邮件、密码圆角描边输入框、忘记密码链接、一个蓝色主按钮“登录”和注册链接。此屏不设底部 Tab Bar。
+**Design language:** NOMAD Airy Precision — large pristine white spaces, premium travel hardware, navy information hierarchy, ocean-blue-to-cyan brand gradients, restrained ice-blue decorative ribbons, generous rounded corners, precise thin strokes, subtle elevation, SF Symbols-like icons and exceptionally clean spacing. All three screens use a visually identical, realistic slate-gray compact smart luggage bag with metallic trim and warm brass details, in a soft studio-lit three-quarter view.
 
-中间【定位】：顶部白底导航栏含通知、居中 NOMAD 字样、个人资料图标；主体为清浅低饱和街道地图，上有蓝色定位点、柔和同心圆范围光晕和同款行李袋定位徽标；地图右侧两个圆形控制按钮；接近底部有白色悬浮信息卡，显示小型行李产品缩略图、模拟地址、距离与“在线”状态；底部四栏原生 Tab Bar，“定位”高亮。
+### Left phone: Sign In
 
-右侧【重量】：共享顶部导航栏，主体为大号深蓝数字“17.5 kg / 23 kg”，下方蓝青渐变胶囊进度条，辅助说明“已用 76%”与“剩余 5.5 kg”；中央出现与前两屏 **完全一致** 的智能行李袋写实产品图；设备名称“Cassie 的 NOMAD-MOD2”；底部浅蓝色行程信息卡显示 PVG → LAX 以及“经济舱”；底部四栏 Tab Bar，“重量”高亮。
+- Centered large gradient `NOMAD` wordmark.
+- Hero image of the realistic smart travel bag against pale curved ice-blue shapes.
+- Two outlined rounded inputs: `Email`, `Password`, with corresponding leading icons.
+- Right-aligned `Forgot Password?` link.
+- Primary blue button `Sign In`.
+- Secondary footer `Don't have an account? Sign Up`.
+- No bottom tab bar on the authentication screen.
 
-渲染为精致、亮调、均匀的产品展示摄影构图：白色或很浅的冷白灰背景、三台设备等距排列、金属细边框、柔和真实落影、无斜视透视、无多余装饰。文本需尽量清晰、对齐准确、信息正确。对任何生成的图像，必须在后续实际 UI 实现中人工校对文本和安全区域。
+### Middle phone: Locate
+
+- White header with notification bell, centered navy `NOMAD` and profile avatar.
+- Cool desaturated street map; blue user-location dot with subtle concentric cyan rings; product pin above. Keep street map labels in English or Latin alphabet.
+- Two circular white map action buttons at upper right.
+- Bottom floating white device card with product thumbnail, sample address `400 XX Street Apt XX`, `20 feet away`, green `Online` status and chevron.
+- Native-style bottom tab bar `Home`, `Weight`, `Locate`, `Profile` with `Locate` selected in blue.
+
+### Right phone: Weight
+
+- White header sharing NOMAD/nav icon proportions with Locate.
+- Large headline `17.5 kg / 23 kg` in deep navy.
+- Wide pill progress bar, blue-to-cyan fill showing approximately 76% of the track.
+- Supporting labels `76% of limit` and `5.5 kg remaining` separated by a light divider.
+- Identical realistically rendered bag hero and product name `Cassie's NOMAD-MOD2`.
+- Pale-blue itinerary card `PVG` (Shanghai) → `LAX` (Los Angeles) with an airplane icon and `Economy` label.
+- Native-style bottom tab bar `Home`, `Weight`, `Locate`, `Profile` with `Weight` selected in blue.
+
+**Rendering:** bright white/cool off-white photographic studio backdrop, three equally spaced front-facing phones, slender realistic metal frame, soft ground shadows, matching status bars and alignment, clean pixel-sharp English text. Treat the result as a **visual preview only**; validate exact safe areas, labels and system font behavior when implementing.
 
 ## Negative constraints
 
+- No Chinese UI copy or mixed-language labels
 - No Android / Material Design
-- No iPhone Pro, Plus or Max proportions
-- No heavy glassmorphism / neon glow / dark mode
-- No colorful saturated base map
-- No unrelated luggage product between screens
-- No crowded cards or oversized nav icons
-- No English and Chinese fonts mixed arbitrarily
-- No incorrect math in the weight summary
-- No content beneath Dynamic Island or home indicator
+- No iPhone Pro / Plus / Max framing
+- No neon, strong glassmorphism or dark mode
+- No saturated busy base map
+- No mismatched product hardware across screens
+- No extra decorative objects or crowded layouts
+- No weight calculation errors
+- No content obscured by Dynamic Island or home indicator
 
-## When implementation is the actual goal
+## Implementation reminder
 
-Image generation only produces a **visual preview**. To build editable Figma frames or application source, use real layout components, native safe-area constraints, actual typography, valid icons and reusable semantic tokens. Do not treat AI-rendered text or coordinates as a technical specification.
+Image generation produces a visual preview, **not** editable Figma source or shippable code. Build native components with semantic tokens and actual safe-area layout constraints instead of tracing generated pixels.
